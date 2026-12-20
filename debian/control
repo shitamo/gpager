@@ -1,0 +1,31 @@
+Source: gpager
+Section: utils
+Priority: optional
+Maintainer: shitamo <sitamo@gmail.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ gettext,
+ libarchive-dev,
+ libcmark-gfm-dev,
+ libcmark-gfm-extensions-dev,
+ libglib2.0-dev,
+ libgtksourceview-5-dev,
+ libgtk-4-dev (>= 4.12),
+ meson (>= 0.60),
+ pkgconf,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: gpager
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Recommends: fonts-noto-cjk
+Description: pager for text files and archives
+ A GTK4 pager: a list of files on the
+ left, the text of the one chosen on the right.  Archives (zip, lzh, rar,
+ 7z, tar ...) are gone into like directories, archives in archives too,
+ and -lh1- of LHarc 1.x is unpacked.
+ .
+ The charset of file names and of texts (Shift_JIS, EUC-JP, ISO-2022-JP,
+ UTF-8, UTF-16) is detected; ANSI color sequences of the PC-9801 days are
+ shown in color.

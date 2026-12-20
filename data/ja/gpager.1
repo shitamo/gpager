@@ -1,0 +1,22 @@
+.TH GPAGER 1 "2026-12-20" "gpager 0.1.0"
+.SH 名前
+gpager \- テキストファイルと書庫のためのファイルページャー
+.SH 書式
+.B gpager
+.RI [ file " | " directory ]...
+.SH 説明
+.B gpager
+は、左にファイルの一覧、右に選んだファイルの中身を表示します。
+書庫 (zip, lzh, rar, 7z, tar など) はディレクトリのように中に入れ、書庫の中の書庫にも入れます。
+名前も本文も文字コード (UTF\-8, Shift_JIS, EUC\-JP, ISO\-2022\-JP, UTF\-16) を判定して表示します。
+gzip, bzip2, xz などで単体圧縮されたファイルは展開して表示します。
+.PP
+キーは、1つの機能にいくつでも割り当てられます (既定では矢印キーと vi の j k h l g G)。
+ウィンドウで F1 を押すと、割り当てを見たり変えたりできます。
+表示のメッセージは、ロケールが日本語のとき日本語になります。
+.SH ファイル
+.I ~/.config/gpager/settings.ini
+.br
+.I ~/.config/gpager/keys.ini
+.SH 作者
+shitamo <sitamo@gmail.com>

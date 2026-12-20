@@ -1,0 +1,22 @@
+.TH GPAGER 1 "2026-11-24" "gpager 0.1.0"
+.SH NAME
+gpager \- a file pager for text files and archives
+.SH SYNOPSIS
+.B gpager
+.RI [ file " | " directory ]...
+.SH DESCRIPTION
+.B gpager
+shows a list of files on the left and the text of the chosen one on the
+right.  An archive (zip, lzh, rar, 7z, tar ...) is gone into like a
+directory; archives in archives too.  The charset of names and texts
+(UTF\-8, Shift_JIS, EUC\-JP, ISO\-2022\-JP, UTF\-16) is detected.
+A file packed by gzip, bzip2, xz ... by itself is shown unpacked.
+.PP
+Any number of keys can be bound to each command (the arrows and the
+j k h l g G of vi, by default).  Press F1 in the window to see and set them.
+.SH FILES
+.I ~/.config/gpager/settings.ini
+.br
+.I ~/.config/gpager/keys.ini
+.SH AUTHOR
+shitamo <sitamo@gmail.com>

@@ -1,0 +1,1517 @@
+# Japanese translation of gpager.
+# Copyright (C) 2026 shitamo
+# This file is distributed under the same license as the gpager package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gpager 0.1.0\n"
+"Report-Msgid-Bugs-To: sitamo@gmail.com\n"
+"POT-Creation-Date: 2026-12-20 17:54+0900\n"
+"PO-Revision-Date: 2026-12-20 18:00+0900\n"
+"Last-Translator: shitamo <sitamo@gmail.com>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/main.c:723
+#, c-format
+msgid "%s bytes"
+msgstr "%s バイト"
+
+#: src/main.c:785
+msgid ""
+"\n"
+"[the rest is not shown]\n"
+msgstr ""
+"\n"
+"[ここから先は省略しています]\n"
+
+#: src/main.c:787
+msgid "Hex dump"
+msgstr "16進表示"
+
+#: src/main.c:787
+msgid "Binary (hex dump)"
+msgstr "バイナリ (16進表示)"
+
+#: src/main.c:832
+msgid " (auto detected)"
+msgstr " (自動判定)"
+
+#: src/main.c:834
+#, c-format
+msgid "  CSV view (delimiter: %s, %u rows × %u columns)"
+msgstr "  CSV 表示 (区切り: %s, %u 行 × %u 列)"
+
+#: src/main.c:837
+msgid " long cells cut"
+msgstr " 長い列は切り詰め"
+
+#: src/main.c:838
+msgid " too many rows, partly shown"
+msgstr " 行が多いので途中まで"
+
+#: src/main.c:842
+msgid "GitHub, ~~ only"
+msgstr "GitHub, ~~ のみ"
+
+#: src/main.c:844
+#, c-format
+msgid "  Markdown view (%s)"
+msgstr "  Markdown 表示 (%s)"
+
+#: src/main.c:846
+msgid " with BOM"
+msgstr " BOM付き"
+
+#: src/main.c:849
+msgid "  Newline: "
+msgstr "  改行: "
+
+#: src/main.c:850
+msgid "mixed"
+msgstr "混在"
+
+#: src/main.c:853
+#, c-format
+msgid "  Bytes that cannot be converted: %lu"
+msgstr "  変換できないバイト: %lu"
+
+#: src/main.c:856
+#, c-format
+msgid ""
+"\n"
+"[%lu bytes after the EOF (^Z) are not shown]\n"
+msgstr ""
+"\n"
+"[EOF (^Z) より後の %lu バイトは表示していません]\n"
+
+#: src/main.c:866
+msgid ""
+"\n"
+"[too large, only the beginning is shown]\n"
+msgstr ""
+"\n"
+"[大きいので先頭だけ表示しています]\n"
+
+#: src/main.c:871
+msgid " or more"
+msgstr " 以上"
+
+#: src/main.c:933
+#, c-format
+msgid "%u entries"
+msgstr "%u 項目"
+
+#: src/main.c:936
+#, c-format
+msgid " (%u marked)"
+msgstr " (印 %u)"
+
+#: src/main.c:943
+#, c-format
+msgid "  Name: unreadable bytes are shown as %XX"
+msgstr "  名前: 読めないバイトを %XX で表示"
+
+#: src/main.c:945
+#, c-format
+msgid "  Name: converted from %s (specified)"
+msgstr "  名前: %s から変換 (指定)"
+
+#: src/main.c:946
+#, c-format
+msgid "  Name: converted from %s (estimated)"
+msgstr "  名前: %s から変換 (推定)"
+
+#: src/main.c:969
+msgid "A directory. Press Enter to go in."
+msgstr "ディレクトリです。Enter で中に入ります。"
+
+#: src/main.c:971
+msgid "Press Enter (or BackSpace) to go up."
+msgstr "Enter (または BackSpace) で上に戻ります。"
+
+#: src/main.c:980
+#, c-format
+msgid ""
+"An archive (%s).\n"
+"Press Enter to list the files in it."
+msgstr ""
+"書庫です (%s)。\n"
+"Enter で中のファイルを一覧します。"
+
+#: src/main.c:991
+msgid "Cannot be read"
+msgstr "読めません"
+
+#: src/main.c:1216
+msgid "path in the archive"
+msgstr "書庫の中のパス"
+
+#: src/main.c:1216
+msgid "file name"
+msgstr "ファイル名"
+
+#: src/main.c:1218
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"The %s is not UTF-8 and cannot be read, so the unreadable bytes are shown as "
+"%%XX.\n"
+"Original bytes: %s"
+msgstr ""
+"%s\n"
+"\n"
+"%sが UTF-8 ではなく、読めないので読めないバイトを %%XX で表示しています。\n"
+"元のバイト列: %s"
+
+#: src/main.c:1221
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"The %s is not UTF-8, so it is shown converted to UTF-8 as %s %s.\n"
+"Original bytes: %s"
+msgstr ""
+"%s\n"
+"\n"
+"%sが UTF-8 ではないので、%s %sとしてUTF-8 に変換して表示しています。\n"
+"元のバイト列: %s"
+
+#: src/main.c:1223
+msgid "(specified in the menu)"
+msgstr "(メニューで指定) "
+
+#: src/main.c:1223
+msgid "(estimated)"
+msgstr "(推定) "
+
+#: src/main.c:1302
+msgid "Mark (files to extract)"
+msgstr "印を付ける (展開するファイル)"
+
+#: src/main.c:1694
+msgid "Font"
+msgstr "表示フォント"
+
+#: src/main.c:1725 src/main.c:2797
+msgid "Open"
+msgstr "開く"
+
+#: src/main.c:1798
+msgid ""
+"No application to open text was found. Set a command in \"Editor settings…\" "
+"of the menu"
+msgstr ""
+"テキストを開くアプリが見つかりません。メニューの「エディタの設定…」でコマンド"
+"を指定してください"
+
+#: src/main.c:1871
+msgid "An archive in an archive cannot be opened in an editor."
+msgstr "書庫の中の書庫はエディタでは開けません。"
+
+#: src/main.c:1881
+#, c-format
+msgid "Cannot open in the editor: %s"
+msgstr "エディタで開けません: %s"
+
+#: src/main.c:1886
+#, c-format
+msgid ""
+"Extracted %s to a temporary file and opened it in the editor (changes do not "
+"go back into the archive)"
+msgstr ""
+"%s を一時ファイルに取り出してエディタで開きました (書き換えても書庫は変わりま"
+"せん)"
+
+#: src/main.c:1888
+#, c-format
+msgid "Opened %s in the editor (press F5 to reload after changing it)"
+msgstr "%s をエディタで開きました (書き換えたら F5 で読み直せます)"
+
+#: src/main.c:1912
+#, c-format
+msgid "Cannot open with \"%s\": %s"
+msgstr "「%s」で開けません: %s"
+
+#: src/main.c:1916
+#, c-format
+msgid "Opened %s with \"%s\"%s"
+msgstr "%s を「%s」で開きました%s"
+
+#: src/main.c:1917
+msgid " (extracted from the archive to a temporary file)"
+msgstr " (書庫から一時ファイルに取り出して)"
+
+#: src/main.c:1960
+msgid "Editor settings"
+msgstr "エディタの設定"
+
+#: src/main.c:1973
+msgid "Editor command:"
+msgstr "エディタのコマンド:"
+
+#: src/main.c:1978
+msgid "(empty: the default application of the desktop)"
+msgstr "(空: デスクトップの既定のアプリ)"
+
+#: src/main.c:1983
+#, c-format
+msgid ""
+"%%f is the file name and %%l is the number of the line shown (%%f is added "
+"at the end if it is missing).\n"
+"Examples:  mousepad %%f      emacs +%%l %%f      gvim +%%l %%f\n"
+"An editor that runs in a terminal is started from the terminal:  mlterm -e "
+"vim +%%l %%f\n"
+"If it is empty, the default application for text (now %s) is used.\n"
+"A file in an archive is extracted to a temporary file and opened."
+msgstr ""
+"%%f はファイル名、%%l は表示している行の番号になります (%%f がなければ最後に"
+"付けます)。\n"
+"例:  mousepad %%f      emacs +%%l %%f      gvim +%%l %%f\n"
+"端末で動くエディタは端末から起動します:  mlterm -e vim +%%l %%f\n"
+"空にすると、テキストの既定のアプリ (今は %s) で開きます。\n"
+"書庫の中のファイルは一時ファイルに取り出して開きます。"
+
+#: src/main.c:1984
+msgid "not found"
+msgstr "見つかりません"
+
+#: src/main.c:1996 src/main.c:2153 src/main.c:2535 src/main.c:2580
+#: src/main.c:2705 src/main.c:3145 src/main.c:3219 src/main.c:3356
+#: src/main.c:3386 src/main.c:3510 src/main.c:3602 src/main.c:4004
+#: src/main.c:4737 src/main.c:5207
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/main.c:2039
+msgid "Delete this association"
+msgstr "この関連付けを削除"
+
+#: src/main.c:2073 src/main.c:5066
+#, c-format
+msgid "Cannot save: %s"
+msgstr "保存できません: %s"
+
+#: src/main.c:2096
+msgid "File associations"
+msgstr "関連付けの設定"
+
+#: src/main.c:2109
+#, c-format
+msgid ""
+"When a command is associated with an extension, the files with it are opened "
+"with the command from the list (with Enter and so on). Shift+Enter opens "
+"without the associations.\n"
+"Any number of extensions can be written, separated by spaces (also double "
+"ones like tar.gz). %f in the command is the file name (for a file in an "
+"archive, the temporary file it is extracted to); if there is no %f, the name "
+"is added at the end. Case is not distinguished (jpg opens JPG too).\n"
+"Example:  extensions \"jpg jpeg png gif\"  command \"eog %f\""
+msgstr ""
+"拡張子にコマンドを関連付けると、一覧でそのファイルを開いたとき (Enter など) "
+"にそのコマンドで開きます。関連付けを使わずに開くのは Shift+Enter です。\n"
+"拡張子は空白で区切っていくつでも書けます (tar.gz のような二重のものも)。コマ"
+"ンドの %f はファイル名 (書庫の中のファイルは一時ファイルに取り出したもの) "
+"で、%f がなければ最後に付けます。大文字と小文字は区別しません (jpg で JPG も"
+"開きます)。\n"
+"例:  拡張子「jpg jpeg png gif」  コマンド「eog %f」"
+
+#: src/main.c:2116
+msgid "Extensions"
+msgstr "拡張子"
+
+#: src/main.c:2121
+msgid "Command"
+msgstr "コマンド"
+
+#: src/main.c:2147
+msgid "Add"
+msgstr "追加"
+
+#: src/main.c:2265
+msgid "Set the text color"
+msgstr "文字色を指定する"
+
+#: src/main.c:2265
+msgid "Set the background color"
+msgstr "背景色を指定する"
+
+#: src/main.c:2270
+msgid "Line number colors"
+msgstr "行番号の色"
+
+#: src/main.c:2284
+msgid ""
+"Colors that are not set stay as the theme (or the PC-98 style colors) has "
+"them. Changes apply to the text at once."
+msgstr ""
+"指定しない色はテーマ (PC-98 風の配色ならその色) のままです。変えるとすぐ本文"
+"に反映されます。"
+
+#: src/main.c:2296
+msgid "Line number background"
+msgstr "行番号の背景色"
+
+#: src/main.c:2296
+msgid "Line number text"
+msgstr "行番号の文字色"
+
+#: src/main.c:2307
+msgid "Reset"
+msgstr "既定に戻す"
+
+#: src/main.c:2313
+msgid "Close"
+msgstr "閉じる"
+
+#: src/main.c:2467
+#, c-format
+msgid "Extraction canceled (%u file(s) already extracted to %s)"
+msgstr "展開を取り消しました (%u 個は %s に展開済み)"
+
+#: src/main.c:2469
+#, c-format
+msgid "Extracted %u file(s) to %s (%u existing file(s) were kept)"
+msgstr "%u 個のファイルを %s に展開しました (%u 個は既にあったので残しました)"
+
+#: src/main.c:2472
+#, c-format
+msgid "Extracted %u file(s) to %s"
+msgstr "%u 個のファイルを %s に展開しました"
+
+#: src/main.c:2477
+msgid "Some files could not be extracted"
+msgstr "展開できなかったファイルがあります"
+
+#: src/main.c:2518
+msgid "Extracting"
+msgstr "展開中"
+
+#: src/main.c:2573
+msgid "The destination is not a directory"
+msgstr "展開先はディレクトリではありません"
+
+#: src/main.c:2580 src/main.c:3219
+msgid "Keep existing files"
+msgstr "既存のファイルは残す"
+
+#: src/main.c:2580 src/main.c:3219
+msgid "Overwrite"
+msgstr "上書きする"
+
+#: src/main.c:2581
+#, c-format
+msgid "%u file(s) already exist in the destination"
+msgstr "%u 個のファイルが展開先に既にあります"
+
+#: src/main.c:2621
+msgid "Extract to"
+msgstr "展開先"
+
+#: src/main.c:2663
+msgid "There is nothing to extract"
+msgstr "展開するものがありません"
+
+#: src/main.c:2672 src/main.c:2708
+msgid "Extract"
+msgstr "展開"
+
+#: src/main.c:2685
+#, c-format
+msgid ""
+"Extract %u file(s). File names are written in UTF-8.\n"
+"Destination:"
+msgstr ""
+"%u 個のファイルを展開します。ファイル名は UTF-8 にして書き出します。\n"
+"展開先:"
+
+#: src/main.c:2697 src/main.c:3348
+msgid "Browse…"
+msgstr "参照…"
+
+#: src/main.c:2797
+msgid "Open (Enter)"
+msgstr "開く (Enter)"
+
+#: src/main.c:2800
+msgid "Open without the associations"
+msgstr "関連付けを使わずに開く"
+
+#: src/main.c:2801 src/main.c:5359 src/main.c:5551 src/keymap.c:89
+msgid "Open in editor"
+msgstr "エディタで開く"
+
+#: src/main.c:2812
+#, c-format
+msgid "Extract the %u marked…"
+msgstr "印を付けた %u 個を展開…"
+
+#: src/main.c:2814
+msgid "Extract this whole archive…"
+msgstr "この書庫を全部展開…"
+
+#: src/main.c:2816 src/main.c:5340
+msgid "Extract…"
+msgstr "展開…"
+
+#: src/main.c:2827 src/main.c:5343
+msgid "Copy…"
+msgstr "コピー…"
+
+#: src/main.c:2828 src/main.c:5343
+msgid "Move…"
+msgstr "移動…"
+
+#: src/main.c:2829 src/main.c:5343
+msgid "Rename…"
+msgstr "名前の変更…"
+
+#: src/main.c:2830 src/main.c:3386 src/main.c:5344 src/keymap.c:52
+msgid "Trash"
+msgstr "ゴミ箱へ"
+
+#: src/main.c:2831 src/main.c:5344
+msgid "Delete permanently…"
+msgstr "完全に削除…"
+
+#: src/main.c:2832
+msgid "Change attributes…"
+msgstr "属性の変更…"
+
+#: src/main.c:2844 src/main.c:5345 src/keymap.c:55
+msgid "Convert name to UTF-8"
+msgstr "名前を UTF-8 に変換"
+
+#: src/main.c:2851 src/main.c:5345
+msgid "New folder…"
+msgstr "新しいフォルダ…"
+
+#: src/main.c:2862
+msgid "Unmark"
+msgstr "印を外す"
+
+#: src/main.c:2862
+msgid "Mark"
+msgstr "印を付ける"
+
+#: src/main.c:2945 src/keymap.c:49
+msgid "Copy"
+msgstr "コピー"
+
+#: src/main.c:2945 src/keymap.c:50
+msgid "Move"
+msgstr "移動"
+
+#: src/main.c:2945
+msgid "Move to Trash"
+msgstr "ゴミ箱へ移動"
+
+#: src/main.c:2945 src/main.c:3386
+msgid "Delete"
+msgstr "削除"
+
+#: src/main.c:2947
+msgid "Copying"
+msgstr "コピー中"
+
+#: src/main.c:2947
+msgid "Moving"
+msgstr "移動中"
+
+#: src/main.c:2947
+msgid "Moving to Trash"
+msgstr "ゴミ箱へ移動中"
+
+#: src/main.c:2947
+msgid "Deleting"
+msgstr "削除中"
+
+#: src/main.c:2949
+msgid "Some items could not be copied"
+msgstr "コピーできなかったものがあります"
+
+#: src/main.c:2949
+msgid "Some items could not be moved"
+msgstr "移動できなかったものがあります"
+
+#: src/main.c:2950
+msgid "Some items could not be moved to the Trash"
+msgstr "ゴミ箱へ移せなかったものがあります"
+
+#: src/main.c:2950
+msgid "Some items could not be deleted"
+msgstr "削除できなかったものがあります"
+
+#: src/main.c:2953
+#, c-format
+msgid "Copied %u file(s) to %s"
+msgstr "%u 個のファイルを %s へコピーしました"
+
+#: src/main.c:2953
+#, c-format
+msgid "Moved %u file(s) to %s"
+msgstr "%u 個のファイルを %s へ移動しました"
+
+#: src/main.c:2955
+#, c-format
+msgid "Copy %s to:"
+msgstr "%s をコピーします。行き先:"
+
+#: src/main.c:2955
+#, c-format
+msgid "Move %s to:"
+msgstr "%s を移動します。行き先:"
+
+#: src/main.c:2956
+#, c-format
+msgid "Copy %u item(s) to:"
+msgstr "%u 個をコピーします。行き先:"
+
+#: src/main.c:2956
+#, c-format
+msgid "Move %u item(s) to:"
+msgstr "%u 個を移動します。行き先:"
+
+#: src/main.c:3020
+msgid ""
+"Files in an archive cannot be changed. Use \"Extract\" to take them out."
+msgstr ""
+"書庫の中のファイルは変えられません。取り出すには「展開」を使ってください。"
+
+#: src/main.c:3091
+#, c-format
+msgid "Moved %u item(s) to the Trash"
+msgstr "%u 個をゴミ箱へ移しました"
+
+#: src/main.c:3093
+#, c-format
+msgid "Deleted %u item(s)"
+msgstr "%u 個を削除しました"
+
+#: src/main.c:3098
+#, c-format
+msgid " (%u existing item(s) were kept)"
+msgstr " (%u 個は既にあったので残しました)"
+
+#: src/main.c:3101
+msgid " — canceled on the way"
+msgstr " — 途中で取り消しました"
+
+#: src/main.c:3203
+msgid "Cannot create the destination directory"
+msgstr "行き先のディレクトリを作れません"
+
+#: src/main.c:3220
+#, c-format
+msgid "%u item(s) already exist in the destination"
+msgstr "%u 個が行き先に既にあります"
+
+#: src/main.c:3221
+msgid ""
+"Directories are merged. Files with the same name in them are handled the "
+"same way."
+msgstr ""
+"ディレクトリどうしは中身を合わせます。その中の同じ名前のファイルも同じように"
+"扱います。"
+
+#: src/main.c:3269
+msgid "Destination"
+msgstr "行き先"
+
+#: src/main.c:3396
+#, c-format
+msgid "%u item(s)"
+msgstr "%u 個"
+
+#: src/main.c:3398
+#, c-format
+msgid "Delete %s permanently?"
+msgstr "%s を完全に削除しますか"
+
+#: src/main.c:3399
+#, c-format
+msgid "Move %s to the Trash?"
+msgstr "%s をゴミ箱へ移しますか"
+
+#: src/main.c:3402
+msgid ""
+"It does not go to the Trash and cannot be undone. Directories are deleted "
+"with their contents."
+msgstr "ゴミ箱には入らず、元に戻せません。ディレクトリは中身も削除します。"
+
+#: src/main.c:3403
+msgid "It can be restored from the Trash."
+msgstr "ゴミ箱から元に戻せます。"
+
+#: src/main.c:3436
+msgid "That name cannot be used"
+msgstr "その名前は使えません"
+
+#: src/main.c:3437
+msgid "An empty name or a name with / cannot be used."
+msgstr "空の名前や、/ を含む名前は使えません。"
+
+#: src/main.c:3447
+#, c-format
+msgid "%s already exists"
+msgstr "%s は既にあります"
+
+#: src/main.c:3451
+#, c-format
+msgid "Cannot rename: %s"
+msgstr "名前を変えられません: %s"
+
+#: src/main.c:3453
+#, c-format
+msgid "Renamed to %s"
+msgstr "名前を %s に変えました"
+
+#: src/main.c:3457
+#, c-format
+msgid "Cannot create the directory: %s"
+msgstr "ディレクトリを作れません: %s"
+
+#: src/main.c:3459
+#, c-format
+msgid "Created %s"
+msgstr "%s を作りました"
+
+#: src/main.c:3541
+#, c-format
+msgid "New name (now %s; after the change it is a UTF-8 name):"
+msgstr "新しい名前 (今の名前は %s です。変えると UTF-8 の名前になります):"
+
+#: src/main.c:3543
+msgid "New name:"
+msgstr "新しい名前:"
+
+#: src/main.c:3544 src/keymap.c:51
+msgid "Rename"
+msgstr "名前の変更"
+
+#: src/main.c:3552 src/keymap.c:54
+msgid "New folder"
+msgstr "新しいフォルダ"
+
+#: src/main.c:3552
+msgid "Name of the directory to create:"
+msgstr "作るディレクトリの名前:"
+
+#: src/main.c:3572
+#, c-format
+msgid "%s: that name already exists\n"
+msgstr "%s: その名前のものが既にあります\n"
+
+#: src/main.c:3581
+msgid "Some names could not be converted"
+msgstr "変換できなかった名前があります"
+
+#: src/main.c:3587
+#, c-format
+msgid "Converted %u name(s) to UTF-8"
+msgstr "%u 個の名前を UTF-8 に変換しました"
+
+#: src/main.c:3602
+msgid "Convert"
+msgstr "変換する"
+
+#: src/main.c:3617
+msgid ""
+"There are no names to convert to UTF-8 (names shown in italics can be "
+"converted)"
+msgstr ""
+"UTF-8 に変換する名前がありません (斜体で表示されている名前が変換できます)"
+
+#: src/main.c:3622
+#, c-format
+msgid "and %u more\n"
+msgstr "ほか %u 個\n"
+
+#: src/main.c:3623
+#, c-format
+msgid "Rename %u item(s) to the UTF-8 names shown?"
+msgstr "%u 個の名前を、表示している UTF-8 の名前に変えますか"
+
+#: src/main.c:3773
+msgid "The date cannot be read"
+msgstr "日付が読めません"
+
+#: src/main.c:3774
+msgid "Write it like 2026-12-19."
+msgstr "2026-12-19 のように書いてください。"
+
+#: src/main.c:3821
+msgid "Some attributes could not be changed"
+msgstr "属性を変えられなかったものがあります"
+
+#: src/main.c:3827
+#, c-format
+msgid "Changed the attributes of %u item(s)"
+msgstr "%u 個の属性を変えました"
+
+#: src/main.c:3837
+msgid "Owner"
+msgstr "所有者"
+
+#: src/main.c:3837
+msgid "Group"
+msgstr "グループ"
+
+#: src/main.c:3837
+msgid "Others"
+msgstr "その他"
+
+#: src/main.c:3838
+msgid "Read"
+msgstr "読み"
+
+#: src/main.c:3838
+msgid "Write"
+msgstr "書き"
+
+#: src/main.c:3838
+msgid "Execute"
+msgstr "実行"
+
+#: src/main.c:3872
+msgid "Change attributes"
+msgstr "属性の変更"
+
+#: src/main.c:3888
+#, c-format
+msgid "Attributes of %s"
+msgstr "%s の属性"
+
+#: src/main.c:3892
+#, c-format
+msgid "Attributes of %u item(s) (only the items you change are applied to all)"
+msgstr "%u 個の属性 (変えた項目だけをすべてに当てます)"
+
+#: src/main.c:3907
+msgid "Change the modification time"
+msgstr "更新日時を変える"
+
+#: src/main.c:3916
+msgid "Choose from a calendar"
+msgstr "カレンダーから選ぶ"
+
+#: src/main.c:3931
+msgid "Now"
+msgstr "今の日時"
+
+#: src/main.c:3941
+#, c-format
+msgid "Now: %s"
+msgstr "今: %s"
+
+#: src/main.c:3942
+#, c-format
+msgid "They differ among the files (the above is from the first, %s)"
+msgstr "今はファイルごとに違います (上は1つめの %s)"
+
+#: src/main.c:3957
+msgid "Permissions"
+msgstr "アクセス権"
+
+#: src/main.c:3994
+msgid "(the permissions of symbolic links are not changed)"
+msgstr "(シンボリックリンクのアクセス権は変えません)"
+
+#: src/main.c:4007
+msgid "Change"
+msgstr "変更"
+
+#: src/main.c:4123
+#, c-format
+msgid "%u found"
+msgstr "%u 件"
+
+#: src/main.c:4129
+msgid "none"
+msgstr "なし"
+
+#: src/main.c:4155
+#, c-format
+msgid "Marked %u item(s)"
+msgstr "%u 個に印を付けました"
+
+#: src/main.c:4215
+msgid "Previous match (↑)"
+msgstr "前の一致 (↑)"
+
+#: src/main.c:4216
+msgid "Next match (↓)"
+msgstr "次の一致 (↓)"
+
+#: src/main.c:4224
+msgid ""
+"A part of a name (case and full-width / half-width are not distinguished). "
+"* ? make a pattern for the whole name (e.g. *.txt)\n"
+"↓ ↑: next / previous match  Enter: to the list  Esc: close"
+msgstr ""
+"名前の一部 (大文字・小文字、全角・半角は区別しません)。* ? で名前全体のパター"
+"ン (例: *.txt)\n"
+"↓ ↑: 次・前の一致  Enter: 一覧へ  Esc: 閉じる"
+
+#: src/main.c:4250
+msgid "Mark all"
+msgstr "印"
+
+#: src/main.c:4251
+msgid "Mark all matches (to copy, extract and so on)"
+msgstr "一致したものすべてに印を付ける (コピー・展開などの対象に)"
+
+#: src/main.c:4601
+#, c-format
+msgid "%s is used by both \"%s: %s\" and \"%s: %s\"."
+msgstr "%s が「%s: %s」と「%s: %s」で重なっています。"
+
+#: src/main.c:4688
+msgid "Enter a key"
+msgstr "キーの入力"
+
+#: src/main.c:4709
+msgid "Key to assign:"
+msgstr "割り当てるキーの入力:"
+
+#: src/main.c:4728
+msgid ""
+"Press a key. Escape, Enter and Tab are taken as keys too, so press the "
+"button to finish."
+msgstr ""
+"キーを押してください。Escape・Enter・Tab もそのままキーになるので、決めるとき"
+"はボタンを押してください。"
+
+#: src/main.c:4855
+msgid "Press to enter a key"
+msgstr "押してキーを入力"
+
+#: src/main.c:4866
+msgid "(not set)"
+msgstr "(未設定)"
+
+#: src/main.c:4950
+msgid "Reset to the default key bindings (press OK to apply)."
+msgstr "既定のキー割り当てにしました (OK で決まります)。"
+
+#: src/main.c:4968
+msgid "Imported (press OK to apply)."
+msgstr "読み込みました (OK で決まります)。"
+
+#: src/main.c:4970
+#, c-format
+msgid "Cannot import: %s"
+msgstr "読み込めません: %s"
+
+#: src/main.c:4983
+msgid "Import key bindings"
+msgstr "キー割り当てのインポート"
+
+#: src/main.c:4997
+#, c-format
+msgid "%s Please change one of them."
+msgstr "%s どちらかを直してください。"
+
+#: src/main.c:5027
+msgid "Exported."
+msgstr "書き出しました。"
+
+#: src/main.c:5029
+#, c-format
+msgid "Cannot export: %s"
+msgstr "書き出せません: %s"
+
+#: src/main.c:5043
+msgid "Export key bindings"
+msgstr "キー割り当てのエクスポート"
+
+#: src/main.c:5121
+msgid "Key bindings"
+msgstr "キー割り当て"
+
+#: src/main.c:5140
+msgid ""
+"One row is one key binding. \"Where\" is the place where the key works "
+"(\"List\" and \"Text\" when the focus is there, \"Anywhere\" always). Press "
+"the key column to enter a key."
+msgstr ""
+"1行が1つのキーの割り当てです。「場所」はそのキーが働くところ (「一覧」「本"
+"文」はそこにフォーカスがあるとき、「どこでも」はいつでも) です。キーの欄を押"
+"すとキーを入力できます。"
+
+#: src/main.c:5167
+msgid "Where"
+msgstr "場所"
+
+#: src/main.c:5169
+msgid "Key"
+msgstr "キー"
+
+#: src/main.c:5171
+msgid "Function"
+msgstr "機能"
+
+#: src/main.c:5187
+msgid "Add an entry"
+msgstr "エントリーを追加"
+
+#: src/main.c:5188
+msgid "Delete the selected entry"
+msgstr "選択されたエントリーを削除"
+
+#: src/main.c:5192
+msgid "Reset to the default key bindings"
+msgstr "既定のキー割り当てに戻す"
+
+#: src/main.c:5193
+msgid "Import…"
+msgstr "インポート…"
+
+#: src/main.c:5194
+msgid "Export…"
+msgstr "エクスポート…"
+
+#: src/main.c:5200
+msgid "Edit"
+msgstr "編集"
+
+#: src/main.c:5334 src/textconv.c:26
+msgid "Auto detect"
+msgstr "自動判定"
+
+#: src/main.c:5338
+msgid "Open…"
+msgstr "開く…"
+
+#: src/main.c:5339 src/keymap.c:81
+msgid "Reload"
+msgstr "再読み込み"
+
+#: src/main.c:5346
+msgid "Change attributes (date and permissions)…"
+msgstr "属性の変更 (日時・アクセス権)…"
+
+#: src/main.c:5356
+msgid "File operations"
+msgstr "ファイル操作"
+
+#: src/main.c:5360
+msgid "Editor settings…"
+msgstr "エディタの設定…"
+
+#: src/main.c:5361
+msgid "File associations…"
+msgstr "関連付けの設定…"
+
+#: src/main.c:5374
+msgid "File name encoding"
+msgstr "ファイル名の文字コード"
+
+#: src/main.c:5376
+msgid "Show escape sequences as colors"
+msgstr "エスケープシーケンスを色にする"
+
+#: src/main.c:5379
+msgid "Follow the system"
+msgstr "システムに従う"
+
+#: src/main.c:5379
+msgid "Light"
+msgstr "ライト"
+
+#: src/main.c:5379
+msgid "Dark"
+msgstr "ダーク"
+
+#: src/main.c:5388
+msgid "Appearance (dark mode)"
+msgstr "外観 (ダークモード)"
+
+#: src/main.c:5391
+msgid "PC-98 style colors (black text background)"
+msgstr "PC-98 風の配色 (本文を黒背景に)"
+
+#: src/main.c:5392 src/main.c:5563
+msgid "Show rendered as Markdown"
+msgstr "Markdown として整形して表示"
+
+#: src/main.c:5393
+msgid "Render Markdown files (.md) automatically"
+msgstr "Markdown ファイル (.md) は自動で整形"
+
+#: src/main.c:5397
+msgid "GitHub (strikethrough only with ~~)"
+msgstr "GitHub (取り消し線は ~~ のみ)"
+
+#: src/main.c:5398
+msgid "CommonMark (no extensions)"
+msgstr "CommonMark (拡張なし)"
+
+#: src/main.c:5408
+msgid "Markdown dialect"
+msgstr "Markdown の方言"
+
+#: src/main.c:5411 src/main.c:5575
+msgid "Show CSV in aligned columns"
+msgstr "CSV を列でそろえて表示"
+
+#: src/main.c:5412
+msgid "Align CSV files (.csv .tsv) automatically"
+msgstr "CSV ファイル (.csv .tsv) は自動でそろえる"
+
+#: src/main.c:5422
+msgid "CSV delimiter"
+msgstr "CSV の区切り文字"
+
+#: src/main.c:5425
+msgid "First CSV row is a header (kept when scrolling)"
+msgstr "CSV の先頭行は見出し (スクロールしても残す)"
+
+#: src/main.c:5426
+msgid "Color the CSV columns"
+msgstr "CSV の列を色分け"
+
+#: src/main.c:5427
+msgid "Cut long CSV cells"
+msgstr "CSV の長い列を切り詰める"
+
+#: src/main.c:5428
+msgid "Show line numbers"
+msgstr "行番号を表示"
+
+#: src/main.c:5429
+msgid "Line number colors…"
+msgstr "行番号の色…"
+
+#: src/main.c:5434
+#, c-format
+msgid "%s characters"
+msgstr "%s 文字"
+
+#: src/main.c:5442
+msgid "TAB width"
+msgstr "TAB の幅"
+
+#: src/main.c:5445
+msgid "Show hidden files"
+msgstr "隠しファイルも表示"
+
+#: src/main.c:5446
+msgid "Font…"
+msgstr "フォント…"
+
+#: src/main.c:5451
+msgid "Key bindings…"
+msgstr "キー割り当て…"
+
+#: src/main.c:5452 src/keymap.c:95
+msgid "Quit"
+msgstr "終了"
+
+#: src/main.c:5529
+msgid "Up (BackSpace)"
+msgstr "上へ (BackSpace)"
+
+#: src/main.c:5547
+msgid "Editor"
+msgstr "エディタ"
+
+#: src/main.c:5551
+#, c-format
+msgid "Open in editor (%s)"
+msgstr "エディタで開く (%s)"
+
+#: src/main.c:5562
+#, c-format
+msgid "Show rendered as Markdown (%s)"
+msgstr "Markdown として整形して表示 (%s)"
+
+#: src/main.c:5574
+#, c-format
+msgid "Show CSV in aligned columns (%s)"
+msgstr "CSV を列でそろえて表示 (%s)"
+
+#: src/main.c:5582
+msgid "Hex"
+msgstr "16進"
+
+#: src/main.c:5584
+msgid "Hex dump (Ctrl+B)"
+msgstr "16進ダンプ (Ctrl+B)"
+
+#: src/main.c:5587
+msgid "Wrap"
+msgstr "折返し"
+
+#: src/main.c:5589
+msgid "Wrap long lines (Ctrl+W)"
+msgstr "長い行を折り返す (Ctrl+W)"
+
+#: src/main.c:5596
+msgid "Text encoding"
+msgstr "本文の文字コード"
+
+#: src/main.c:5630
+msgid "Name"
+msgstr "名前"
+
+#: src/main.c:5633
+msgid "Size"
+msgstr "サイズ"
+
+#: src/main.c:5635
+msgid "Date"
+msgstr "日時"
+
+#: src/main.c:5667 src/keymap.c:78
+msgid "Find previous"
+msgstr "前を検索"
+
+#: src/main.c:5668 src/keymap.c:77
+msgid "Find next"
+msgstr "次を検索"
+
+#: src/location.c:298
+msgid "This archive cannot be read"
+msgstr "読めない書庫です"
+
+#: src/location.c:331
+#, c-format
+msgid "Cannot read the archive: %s"
+msgstr "書庫が読めません: %s"
+
+#: src/location.c:356
+msgid "Cannot read the archive"
+msgstr "書庫が読めません"
+
+#: src/location.c:367
+msgid "Encrypted, cannot be read"
+msgstr "暗号化されていて読めません"
+
+#: src/location.c:383
+msgid "Too large"
+msgstr "大きすぎます"
+
+#: src/location.c:388
+msgid "Out of memory"
+msgstr "メモリが足りません"
+
+#: src/location.c:393
+msgid "The -lh1- data ends too early"
+msgstr "-lh1- のデータが途中で切れています"
+
+#: src/location.c:423
+#, c-format
+msgid "Cannot extract: %s"
+msgstr "展開できません: %s"
+
+#: src/location.c:433
+msgid "Not found in the archive"
+msgstr "書庫の中に見つかりません"
+
+#: src/location.c:950
+msgid "There is nothing above this"
+msgstr "これより上はありません"
+
+#: src/location.c:964
+msgid "Cannot open the directory"
+msgstr "ディレクトリを開けません"
+
+#: src/location.c:979
+msgid "Not an archive"
+msgstr "書庫ではありません"
+
+#: src/location.c:1232
+msgid "There are no files to extract"
+msgstr "展開するファイルがありません"
+
+#: src/location.c:1233
+msgid "No archive in the selection (select an archive file)"
+msgstr "選んだものに書庫がありません (書庫のファイルを選んでください)"
+
+#: src/location.c:1295
+msgid "Cannot extract -lh1-"
+msgstr "-lh1- を展開できません"
+
+#: src/location.c:1314
+msgid "Cannot extract"
+msgstr "展開できません"
+
+#: src/location.c:1371
+msgid "Cannot open the archive\n"
+msgstr "書庫を開けません\n"
+
+#: src/location.c:1407
+#, c-format
+msgid "%s: encrypted, cannot be extracted\n"
+msgstr "%s: 暗号化されていて展開できません\n"
+
+#: src/location.c:1430
+#, c-format
+msgid "Cannot read the archive to the end: %s\n"
+msgstr "書庫が途中で読めません: %s\n"
+
+#: src/keymap.c:30
+msgid "Up"
+msgstr "上へ"
+
+#: src/keymap.c:31
+msgid "Down"
+msgstr "下へ"
+
+#: src/keymap.c:32 src/keymap.c:63
+msgid "Previous page"
+msgstr "前のページ"
+
+#: src/keymap.c:33 src/keymap.c:64
+msgid "Next page"
+msgstr "次のページ"
+
+#: src/keymap.c:34 src/keymap.c:67
+msgid "To the top"
+msgstr "先頭へ"
+
+#: src/keymap.c:35 src/keymap.c:68
+msgid "To the end"
+msgstr "末尾へ"
+
+#: src/keymap.c:36
+msgid "Open (enter a directory or archive / go to the text)"
+msgstr "開く (ディレクトリ・書庫に入る / 本文へ)"
+
+#: src/keymap.c:37
+msgid "Open without the associations (enter an archive / go to the text)"
+msgstr "関連付けを使わずに開く (書庫に入る / 本文へ)"
+
+#: src/keymap.c:38
+msgid "To the parent directory (leave an archive)"
+msgstr "上のディレクトリへ (書庫から出る)"
+
+#: src/keymap.c:39
+msgid "Text: next page"
+msgstr "本文を次のページへ"
+
+#: src/keymap.c:40
+msgid "Text: previous page"
+msgstr "本文を前のページへ"
+
+#: src/keymap.c:41
+msgid "Move to the text"
+msgstr "本文へ移る"
+
+#: src/keymap.c:43
+msgid "Mark / unmark (and go to the next)"
+msgstr "印を付ける・外す (次へ進む)"
+
+#: src/keymap.c:44
+msgid "Mark / unmark all"
+msgstr "すべてに印を付ける・外す"
+
+#: src/keymap.c:45
+msgid "Extract (the marked ones, or the selected one)"
+msgstr "展開 (印を付けたもの、なければ選んでいるもの)"
+
+#: src/keymap.c:47
+msgid "Menu (same as right click)"
+msgstr "メニュー (右クリックと同じ)"
+
+#: src/keymap.c:53
+msgid "Delete permanently"
+msgstr "完全に削除"
+
+#: src/keymap.c:57
+msgid "Search names"
+msgstr "名前を検索"
+
+#: src/keymap.c:59
+msgid "Change attributes (date and permissions)"
+msgstr "属性の変更 (日時・アクセス権)"
+
+#: src/keymap.c:61
+msgid "Up one line"
+msgstr "1行上へ"
+
+#: src/keymap.c:62
+msgid "Down one line"
+msgstr "1行下へ"
+
+#: src/keymap.c:65
+msgid "Up half a page"
+msgstr "半ページ上へ"
+
+#: src/keymap.c:66
+msgid "Down half a page"
+msgstr "半ページ下へ"
+
+#: src/keymap.c:69
+msgid "Scroll left (no wrapping)"
+msgstr "左へずらす (折返しなし)"
+
+#: src/keymap.c:70
+msgid "Scroll right (no wrapping)"
+msgstr "右へずらす (折返しなし)"
+
+#: src/keymap.c:71
+msgid "Next file"
+msgstr "次のファイル"
+
+#: src/keymap.c:72
+msgid "Previous file"
+msgstr "前のファイル"
+
+#: src/keymap.c:73
+msgid "Back to the list"
+msgstr "一覧へ戻る"
+
+#: src/keymap.c:74
+msgid "Find"
+msgstr "検索"
+
+#: src/keymap.c:76
+msgid "Find (names in the list, text in the text)"
+msgstr "検索 (一覧では名前、本文では本文)"
+
+#: src/keymap.c:79
+msgid "To the parent directory"
+msgstr "上のディレクトリへ"
+
+#: src/keymap.c:80
+msgid "Open file…"
+msgstr "ファイルを開く…"
+
+#: src/keymap.c:82
+msgid "Toggle hidden files"
+msgstr "隠しファイルの表示を切替"
+
+#: src/keymap.c:83
+msgid "Toggle line wrapping"
+msgstr "折返しを切替"
+
+#: src/keymap.c:84
+msgid "Toggle hex dump"
+msgstr "16進表示を切替"
+
+#: src/keymap.c:85
+msgid "Toggle escape sequence colors"
+msgstr "エスケープシーケンスの色を切替"
+
+#: src/keymap.c:86
+msgid "Toggle PC-98 style colors"
+msgstr "PC-98 風の配色を切替"
+
+#: src/keymap.c:87
+msgid "Next text encoding"
+msgstr "本文の文字コードを次へ"
+
+#: src/keymap.c:88
+msgid "Text encoding: back to auto detection"
+msgstr "本文の文字コードを自動判定に戻す"
+
+#: src/keymap.c:90
+msgid "Toggle line numbers"
+msgstr "行番号の表示を切替"
+
+#: src/keymap.c:91
+msgid "Toggle rendered Markdown"
+msgstr "Markdown の整形表示を切替"
+
+#: src/keymap.c:92
+msgid "Toggle CSV column view"
+msgstr "CSV の列そろえ表示を切替"
+
+#: src/keymap.c:93
+msgid "Cycle TAB width (8→4→2)"
+msgstr "TAB の幅を切替 (8→4→2)"
+
+#: src/keymap.c:94
+msgid "Key bindings (list and settings)"
+msgstr "キー割り当て (一覧と設定)"
+
+#: src/keymap.c:99
+msgid "List"
+msgstr "一覧"
+
+#: src/keymap.c:99
+msgid "Text"
+msgstr "本文"
+
+#: src/keymap.c:99
+msgid "Anywhere"
+msgstr "どこでも"
+
+#: src/keymap.c:289
+#, c-format
+msgid "There is no [%s]"
+msgstr "[%s] がありません"
+
+#: src/keymap.c:326
+msgid ""
+" gpager key bindings. command=key;key;... (empty: no key)\n"
+" Key names are written the GTK way: j  <Shift>g  <Control>f  Page_Down  "
+"space  F3"
+msgstr ""
+" gpager のキー割り当て。機能=キー;キー;… (空にするとキーなし)\n"
+" キーの名前は GTK の書き方: j  <Shift>g  <Control>f  Page_Down  space  F3"
+
+#: src/keymap.c:411
+msgid ", "
+msgstr "、"
+
+#: src/assoc.c:92
+#, c-format
+msgid ""
+" gpager file associations. extensions=command (any number of extensions, "
+"separated by spaces)\n"
+" %f is the file name (for a file in an archive, the temporary file it is "
+"extracted to)"
+msgstr ""
+" gpager の関連付け。拡張子=コマンド (拡張子は空白区切りでいくつでも)\n"
+" %f はファイル名 (書庫の中のファイルは取り出した一時ファイル)"
+
+#: src/markdown.c:259
+msgid "[image: "
+msgstr "[画像: "
+
+#: src/csv.c:31
+msgid "Auto"
+msgstr "自動"
+
+#: src/csv.c:31
+msgid "Comma (,)"
+msgstr "カンマ (,)"
+
+#: src/csv.c:31
+msgid "Tab"
+msgstr "タブ"
+
+#: src/csv.c:31
+msgid "Semicolon (;)"
+msgstr "セミコロン (;)"
+
+#: src/csv.c:31
+msgid "Vertical bar (|)"
+msgstr "縦棒 (|)"
+
+#: src/csv.c:31
+msgid "Space"
+msgstr "空白"
+
+#: src/fileops.c:143
+#, c-format
+msgid "%s is already in the destination (it is the same place)"
+msgstr "%s は既に行き先にあります (元と同じ場所です)"
+
+#: src/fileops.c:148
+#, c-format
+msgid "Cannot move %s into itself"
+msgstr "%s を、それ自身の中へは移動できません"
+
+#: src/fileops.c:149
+#, c-format
+msgid "Cannot copy %s into itself"
+msgstr "%s を、それ自身の中へはコピーできません"

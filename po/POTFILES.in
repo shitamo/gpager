@@ -1,0 +1,8 @@
+src/main.c
+src/location.c
+src/keymap.c
+src/assoc.c
+src/markdown.c
+src/csv.c
+src/fileops.c
+src/textconv.c

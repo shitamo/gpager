@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=gpager
+GenericName=File Pager
+GenericName[ja]=ファイルページャー
+Comment=Read text files and the files in archives, in whatever charset they are
+Comment[ja]=テキストや書庫の中のファイルを文字コードを判定して読む
+Exec=gpager %F
+Icon=gpager
+Terminal=false
+StartupWMClass=gpager
+Categories=Utility;Viewer;
+MimeType=text/plain;application/zip;application/x-lha;application/x-lzh-compressed;application/x-tar;application/x-compressed-tar;application/vnd.rar;application/x-7z-compressed;

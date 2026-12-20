@@ -1,0 +1,1465 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the gpager package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: gpager 0.1.0\n"
+"Report-Msgid-Bugs-To: sitamo@gmail.com\n"
+"POT-Creation-Date: 2026-12-20 17:56+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.c:723
+#, c-format
+msgid "%s bytes"
+msgstr ""
+
+#: src/main.c:785
+msgid ""
+"\n"
+"[the rest is not shown]\n"
+msgstr ""
+
+#: src/main.c:787
+msgid "Hex dump"
+msgstr ""
+
+#: src/main.c:787
+msgid "Binary (hex dump)"
+msgstr ""
+
+#: src/main.c:832
+msgid " (auto detected)"
+msgstr ""
+
+#: src/main.c:834
+#, c-format
+msgid "  CSV view (delimiter: %s, %u rows × %u columns)"
+msgstr ""
+
+#: src/main.c:837
+msgid " long cells cut"
+msgstr ""
+
+#: src/main.c:838
+msgid " too many rows, partly shown"
+msgstr ""
+
+#: src/main.c:842
+msgid "GitHub, ~~ only"
+msgstr ""
+
+#: src/main.c:844
+#, c-format
+msgid "  Markdown view (%s)"
+msgstr ""
+
+#: src/main.c:846
+msgid " with BOM"
+msgstr ""
+
+#: src/main.c:849
+msgid "  Newline: "
+msgstr ""
+
+#: src/main.c:850
+msgid "mixed"
+msgstr ""
+
+#: src/main.c:853
+#, c-format
+msgid "  Bytes that cannot be converted: %lu"
+msgstr ""
+
+#: src/main.c:856
+#, c-format
+msgid ""
+"\n"
+"[%lu bytes after the EOF (^Z) are not shown]\n"
+msgstr ""
+
+#: src/main.c:866
+msgid ""
+"\n"
+"[too large, only the beginning is shown]\n"
+msgstr ""
+
+#: src/main.c:871
+msgid " or more"
+msgstr ""
+
+#: src/main.c:933
+#, c-format
+msgid "%u entries"
+msgstr ""
+
+#: src/main.c:936
+#, c-format
+msgid " (%u marked)"
+msgstr ""
+
+#: src/main.c:943
+#, c-format
+msgid "  Name: unreadable bytes are shown as %XX"
+msgstr ""
+
+#: src/main.c:945
+#, c-format
+msgid "  Name: converted from %s (specified)"
+msgstr ""
+
+#: src/main.c:946
+#, c-format
+msgid "  Name: converted from %s (estimated)"
+msgstr ""
+
+#: src/main.c:969
+msgid "A directory. Press Enter to go in."
+msgstr ""
+
+#: src/main.c:971
+msgid "Press Enter (or BackSpace) to go up."
+msgstr ""
+
+#: src/main.c:980
+#, c-format
+msgid ""
+"An archive (%s).\n"
+"Press Enter to list the files in it."
+msgstr ""
+
+#: src/main.c:991
+msgid "Cannot be read"
+msgstr ""
+
+#: src/main.c:1216
+msgid "path in the archive"
+msgstr ""
+
+#: src/main.c:1216
+msgid "file name"
+msgstr ""
+
+#: src/main.c:1218
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"The %s is not UTF-8 and cannot be read, so the unreadable bytes are shown as "
+"%%XX.\n"
+"Original bytes: %s"
+msgstr ""
+
+#: src/main.c:1221
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"The %s is not UTF-8, so it is shown converted to UTF-8 as %s %s.\n"
+"Original bytes: %s"
+msgstr ""
+
+#: src/main.c:1223
+msgid "(specified in the menu)"
+msgstr ""
+
+#: src/main.c:1223
+msgid "(estimated)"
+msgstr ""
+
+#: src/main.c:1302
+msgid "Mark (files to extract)"
+msgstr ""
+
+#: src/main.c:1694
+msgid "Font"
+msgstr ""
+
+#: src/main.c:1725 src/main.c:2797
+msgid "Open"
+msgstr ""
+
+#: src/main.c:1798
+msgid ""
+"No application to open text was found. Set a command in \"Editor settings…\" "
+"of the menu"
+msgstr ""
+
+#: src/main.c:1871
+msgid "An archive in an archive cannot be opened in an editor."
+msgstr ""
+
+#: src/main.c:1881
+#, c-format
+msgid "Cannot open in the editor: %s"
+msgstr ""
+
+#: src/main.c:1886
+#, c-format
+msgid ""
+"Extracted %s to a temporary file and opened it in the editor (changes do not "
+"go back into the archive)"
+msgstr ""
+
+#: src/main.c:1888
+#, c-format
+msgid "Opened %s in the editor (press F5 to reload after changing it)"
+msgstr ""
+
+#: src/main.c:1912
+#, c-format
+msgid "Cannot open with \"%s\": %s"
+msgstr ""
+
+#: src/main.c:1916
+#, c-format
+msgid "Opened %s with \"%s\"%s"
+msgstr ""
+
+#: src/main.c:1917
+msgid " (extracted from the archive to a temporary file)"
+msgstr ""
+
+#: src/main.c:1960
+msgid "Editor settings"
+msgstr ""
+
+#: src/main.c:1973
+msgid "Editor command:"
+msgstr ""
+
+#: src/main.c:1978
+msgid "(empty: the default application of the desktop)"
+msgstr ""
+
+#: src/main.c:1983
+#, c-format
+msgid ""
+"%%f is the file name and %%l is the number of the line shown (%%f is added "
+"at the end if it is missing).\n"
+"Examples:  mousepad %%f      emacs +%%l %%f      gvim +%%l %%f\n"
+"An editor that runs in a terminal is started from the terminal:  mlterm -e "
+"vim +%%l %%f\n"
+"If it is empty, the default application for text (now %s) is used.\n"
+"A file in an archive is extracted to a temporary file and opened."
+msgstr ""
+
+#: src/main.c:1984
+msgid "not found"
+msgstr ""
+
+#: src/main.c:1996 src/main.c:2153 src/main.c:2535 src/main.c:2580
+#: src/main.c:2705 src/main.c:3145 src/main.c:3219 src/main.c:3356
+#: src/main.c:3386 src/main.c:3510 src/main.c:3602 src/main.c:4004
+#: src/main.c:4737 src/main.c:5207
+msgid "Cancel"
+msgstr ""
+
+#: src/main.c:2039
+msgid "Delete this association"
+msgstr ""
+
+#: src/main.c:2073 src/main.c:5066
+#, c-format
+msgid "Cannot save: %s"
+msgstr ""
+
+#: src/main.c:2096
+msgid "File associations"
+msgstr ""
+
+#: src/main.c:2109
+#, c-format
+msgid ""
+"When a command is associated with an extension, the files with it are opened "
+"with the command from the list (with Enter and so on). Shift+Enter opens "
+"without the associations.\n"
+"Any number of extensions can be written, separated by spaces (also double "
+"ones like tar.gz). %f in the command is the file name (for a file in an "
+"archive, the temporary file it is extracted to); if there is no %f, the name "
+"is added at the end. Case is not distinguished (jpg opens JPG too).\n"
+"Example:  extensions \"jpg jpeg png gif\"  command \"eog %f\""
+msgstr ""
+
+#: src/main.c:2116
+msgid "Extensions"
+msgstr ""
+
+#: src/main.c:2121
+msgid "Command"
+msgstr ""
+
+#: src/main.c:2147
+msgid "Add"
+msgstr ""
+
+#: src/main.c:2265
+msgid "Set the text color"
+msgstr ""
+
+#: src/main.c:2265
+msgid "Set the background color"
+msgstr ""
+
+#: src/main.c:2270
+msgid "Line number colors"
+msgstr ""
+
+#: src/main.c:2284
+msgid ""
+"Colors that are not set stay as the theme (or the PC-98 style colors) has "
+"them. Changes apply to the text at once."
+msgstr ""
+
+#: src/main.c:2296
+msgid "Line number background"
+msgstr ""
+
+#: src/main.c:2296
+msgid "Line number text"
+msgstr ""
+
+#: src/main.c:2307
+msgid "Reset"
+msgstr ""
+
+#: src/main.c:2313
+msgid "Close"
+msgstr ""
+
+#: src/main.c:2467
+#, c-format
+msgid "Extraction canceled (%u file(s) already extracted to %s)"
+msgstr ""
+
+#: src/main.c:2469
+#, c-format
+msgid "Extracted %u file(s) to %s (%u existing file(s) were kept)"
+msgstr ""
+
+#: src/main.c:2472
+#, c-format
+msgid "Extracted %u file(s) to %s"
+msgstr ""
+
+#: src/main.c:2477
+msgid "Some files could not be extracted"
+msgstr ""
+
+#: src/main.c:2518
+msgid "Extracting"
+msgstr ""
+
+#: src/main.c:2573
+msgid "The destination is not a directory"
+msgstr ""
+
+#: src/main.c:2580 src/main.c:3219
+msgid "Keep existing files"
+msgstr ""
+
+#: src/main.c:2580 src/main.c:3219
+msgid "Overwrite"
+msgstr ""
+
+#: src/main.c:2581
+#, c-format
+msgid "%u file(s) already exist in the destination"
+msgstr ""
+
+#: src/main.c:2621
+msgid "Extract to"
+msgstr ""
+
+#: src/main.c:2663
+msgid "There is nothing to extract"
+msgstr ""
+
+#: src/main.c:2672 src/main.c:2708
+msgid "Extract"
+msgstr ""
+
+#: src/main.c:2685
+#, c-format
+msgid ""
+"Extract %u file(s). File names are written in UTF-8.\n"
+"Destination:"
+msgstr ""
+
+#: src/main.c:2697 src/main.c:3348
+msgid "Browse…"
+msgstr ""
+
+#: src/main.c:2797
+msgid "Open (Enter)"
+msgstr ""
+
+#: src/main.c:2800
+msgid "Open without the associations"
+msgstr ""
+
+#: src/main.c:2801 src/main.c:5359 src/main.c:5551 src/keymap.c:89
+msgid "Open in editor"
+msgstr ""
+
+#: src/main.c:2812
+#, c-format
+msgid "Extract the %u marked…"
+msgstr ""
+
+#: src/main.c:2814
+msgid "Extract this whole archive…"
+msgstr ""
+
+#: src/main.c:2816 src/main.c:5340
+msgid "Extract…"
+msgstr ""
+
+#: src/main.c:2827 src/main.c:5343
+msgid "Copy…"
+msgstr ""
+
+#: src/main.c:2828 src/main.c:5343
+msgid "Move…"
+msgstr ""
+
+#: src/main.c:2829 src/main.c:5343
+msgid "Rename…"
+msgstr ""
+
+#: src/main.c:2830 src/main.c:3386 src/main.c:5344 src/keymap.c:52
+msgid "Trash"
+msgstr ""
+
+#: src/main.c:2831 src/main.c:5344
+msgid "Delete permanently…"
+msgstr ""
+
+#: src/main.c:2832
+msgid "Change attributes…"
+msgstr ""
+
+#: src/main.c:2844 src/main.c:5345 src/keymap.c:55
+msgid "Convert name to UTF-8"
+msgstr ""
+
+#: src/main.c:2851 src/main.c:5345
+msgid "New folder…"
+msgstr ""
+
+#: src/main.c:2862
+msgid "Unmark"
+msgstr ""
+
+#: src/main.c:2862
+msgid "Mark"
+msgstr ""
+
+#: src/main.c:2945 src/keymap.c:49
+msgid "Copy"
+msgstr ""
+
+#: src/main.c:2945 src/keymap.c:50
+msgid "Move"
+msgstr ""
+
+#: src/main.c:2945
+msgid "Move to Trash"
+msgstr ""
+
+#: src/main.c:2945 src/main.c:3386
+msgid "Delete"
+msgstr ""
+
+#: src/main.c:2947
+msgid "Copying"
+msgstr ""
+
+#: src/main.c:2947
+msgid "Moving"
+msgstr ""
+
+#: src/main.c:2947
+msgid "Moving to Trash"
+msgstr ""
+
+#: src/main.c:2947
+msgid "Deleting"
+msgstr ""
+
+#: src/main.c:2949
+msgid "Some items could not be copied"
+msgstr ""
+
+#: src/main.c:2949
+msgid "Some items could not be moved"
+msgstr ""
+
+#: src/main.c:2950
+msgid "Some items could not be moved to the Trash"
+msgstr ""
+
+#: src/main.c:2950
+msgid "Some items could not be deleted"
+msgstr ""
+
+#: src/main.c:2953
+#, c-format
+msgid "Copied %u file(s) to %s"
+msgstr ""
+
+#: src/main.c:2953
+#, c-format
+msgid "Moved %u file(s) to %s"
+msgstr ""
+
+#: src/main.c:2955
+#, c-format
+msgid "Copy %s to:"
+msgstr ""
+
+#: src/main.c:2955
+#, c-format
+msgid "Move %s to:"
+msgstr ""
+
+#: src/main.c:2956
+#, c-format
+msgid "Copy %u item(s) to:"
+msgstr ""
+
+#: src/main.c:2956
+#, c-format
+msgid "Move %u item(s) to:"
+msgstr ""
+
+#: src/main.c:3020
+msgid ""
+"Files in an archive cannot be changed. Use \"Extract\" to take them out."
+msgstr ""
+
+#: src/main.c:3091
+#, c-format
+msgid "Moved %u item(s) to the Trash"
+msgstr ""
+
+#: src/main.c:3093
+#, c-format
+msgid "Deleted %u item(s)"
+msgstr ""
+
+#: src/main.c:3098
+#, c-format
+msgid " (%u existing item(s) were kept)"
+msgstr ""
+
+#: src/main.c:3101
+msgid " — canceled on the way"
+msgstr ""
+
+#: src/main.c:3203
+msgid "Cannot create the destination directory"
+msgstr ""
+
+#: src/main.c:3220
+#, c-format
+msgid "%u item(s) already exist in the destination"
+msgstr ""
+
+#: src/main.c:3221
+msgid ""
+"Directories are merged. Files with the same name in them are handled the "
+"same way."
+msgstr ""
+
+#: src/main.c:3269
+msgid "Destination"
+msgstr ""
+
+#: src/main.c:3396
+#, c-format
+msgid "%u item(s)"
+msgstr ""
+
+#: src/main.c:3398
+#, c-format
+msgid "Delete %s permanently?"
+msgstr ""
+
+#: src/main.c:3399
+#, c-format
+msgid "Move %s to the Trash?"
+msgstr ""
+
+#: src/main.c:3402
+msgid ""
+"It does not go to the Trash and cannot be undone. Directories are deleted "
+"with their contents."
+msgstr ""
+
+#: src/main.c:3403
+msgid "It can be restored from the Trash."
+msgstr ""
+
+#: src/main.c:3436
+msgid "That name cannot be used"
+msgstr ""
+
+#: src/main.c:3437
+msgid "An empty name or a name with / cannot be used."
+msgstr ""
+
+#: src/main.c:3447
+#, c-format
+msgid "%s already exists"
+msgstr ""
+
+#: src/main.c:3451
+#, c-format
+msgid "Cannot rename: %s"
+msgstr ""
+
+#: src/main.c:3453
+#, c-format
+msgid "Renamed to %s"
+msgstr ""
+
+#: src/main.c:3457
+#, c-format
+msgid "Cannot create the directory: %s"
+msgstr ""
+
+#: src/main.c:3459
+#, c-format
+msgid "Created %s"
+msgstr ""
+
+#: src/main.c:3541
+#, c-format
+msgid "New name (now %s; after the change it is a UTF-8 name):"
+msgstr ""
+
+#: src/main.c:3543
+msgid "New name:"
+msgstr ""
+
+#: src/main.c:3544 src/keymap.c:51
+msgid "Rename"
+msgstr ""
+
+#: src/main.c:3552 src/keymap.c:54
+msgid "New folder"
+msgstr ""
+
+#: src/main.c:3552
+msgid "Name of the directory to create:"
+msgstr ""
+
+#: src/main.c:3572
+#, c-format
+msgid "%s: that name already exists\n"
+msgstr ""
+
+#: src/main.c:3581
+msgid "Some names could not be converted"
+msgstr ""
+
+#: src/main.c:3587
+#, c-format
+msgid "Converted %u name(s) to UTF-8"
+msgstr ""
+
+#: src/main.c:3602
+msgid "Convert"
+msgstr ""
+
+#: src/main.c:3617
+msgid ""
+"There are no names to convert to UTF-8 (names shown in italics can be "
+"converted)"
+msgstr ""
+
+#: src/main.c:3622
+#, c-format
+msgid "and %u more\n"
+msgstr ""
+
+#: src/main.c:3623
+#, c-format
+msgid "Rename %u item(s) to the UTF-8 names shown?"
+msgstr ""
+
+#: src/main.c:3773
+msgid "The date cannot be read"
+msgstr ""
+
+#: src/main.c:3774
+msgid "Write it like 2026-12-19."
+msgstr ""
+
+#: src/main.c:3821
+msgid "Some attributes could not be changed"
+msgstr ""
+
+#: src/main.c:3827
+#, c-format
+msgid "Changed the attributes of %u item(s)"
+msgstr ""
+
+#: src/main.c:3837
+msgid "Owner"
+msgstr ""
+
+#: src/main.c:3837
+msgid "Group"
+msgstr ""
+
+#: src/main.c:3837
+msgid "Others"
+msgstr ""
+
+#: src/main.c:3838
+msgid "Read"
+msgstr ""
+
+#: src/main.c:3838
+msgid "Write"
+msgstr ""
+
+#: src/main.c:3838
+msgid "Execute"
+msgstr ""
+
+#: src/main.c:3872
+msgid "Change attributes"
+msgstr ""
+
+#: src/main.c:3888
+#, c-format
+msgid "Attributes of %s"
+msgstr ""
+
+#: src/main.c:3892
+#, c-format
+msgid "Attributes of %u item(s) (only the items you change are applied to all)"
+msgstr ""
+
+#: src/main.c:3907
+msgid "Change the modification time"
+msgstr ""
+
+#: src/main.c:3916
+msgid "Choose from a calendar"
+msgstr ""
+
+#: src/main.c:3931
+msgid "Now"
+msgstr ""
+
+#: src/main.c:3941
+#, c-format
+msgid "Now: %s"
+msgstr ""
+
+#: src/main.c:3942
+#, c-format
+msgid "They differ among the files (the above is from the first, %s)"
+msgstr ""
+
+#: src/main.c:3957
+msgid "Permissions"
+msgstr ""
+
+#: src/main.c:3994
+msgid "(the permissions of symbolic links are not changed)"
+msgstr ""
+
+#: src/main.c:4007
+msgid "Change"
+msgstr ""
+
+#: src/main.c:4123
+#, c-format
+msgid "%u found"
+msgstr ""
+
+#: src/main.c:4129
+msgid "none"
+msgstr ""
+
+#: src/main.c:4155
+#, c-format
+msgid "Marked %u item(s)"
+msgstr ""
+
+#: src/main.c:4215
+msgid "Previous match (↑)"
+msgstr ""
+
+#: src/main.c:4216
+msgid "Next match (↓)"
+msgstr ""
+
+#: src/main.c:4224
+msgid ""
+"A part of a name (case and full-width / half-width are not distinguished). "
+"* ? make a pattern for the whole name (e.g. *.txt)\n"
+"↓ ↑: next / previous match  Enter: to the list  Esc: close"
+msgstr ""
+
+#: src/main.c:4250
+msgid "Mark all"
+msgstr ""
+
+#: src/main.c:4251
+msgid "Mark all matches (to copy, extract and so on)"
+msgstr ""
+
+#: src/main.c:4601
+#, c-format
+msgid "%s is used by both \"%s: %s\" and \"%s: %s\"."
+msgstr ""
+
+#: src/main.c:4688
+msgid "Enter a key"
+msgstr ""
+
+#: src/main.c:4709
+msgid "Key to assign:"
+msgstr ""
+
+#: src/main.c:4728
+msgid ""
+"Press a key. Escape, Enter and Tab are taken as keys too, so press the "
+"button to finish."
+msgstr ""
+
+#: src/main.c:4855
+msgid "Press to enter a key"
+msgstr ""
+
+#: src/main.c:4866
+msgid "(not set)"
+msgstr ""
+
+#: src/main.c:4950
+msgid "Reset to the default key bindings (press OK to apply)."
+msgstr ""
+
+#: src/main.c:4968
+msgid "Imported (press OK to apply)."
+msgstr ""
+
+#: src/main.c:4970
+#, c-format
+msgid "Cannot import: %s"
+msgstr ""
+
+#: src/main.c:4983
+msgid "Import key bindings"
+msgstr ""
+
+#: src/main.c:4997
+#, c-format
+msgid "%s Please change one of them."
+msgstr ""
+
+#: src/main.c:5027
+msgid "Exported."
+msgstr ""
+
+#: src/main.c:5029
+#, c-format
+msgid "Cannot export: %s"
+msgstr ""
+
+#: src/main.c:5043
+msgid "Export key bindings"
+msgstr ""
+
+#: src/main.c:5121
+msgid "Key bindings"
+msgstr ""
+
+#: src/main.c:5140
+msgid ""
+"One row is one key binding. \"Where\" is the place where the key works "
+"(\"List\" and \"Text\" when the focus is there, \"Anywhere\" always). Press "
+"the key column to enter a key."
+msgstr ""
+
+#: src/main.c:5167
+msgid "Where"
+msgstr ""
+
+#: src/main.c:5169
+msgid "Key"
+msgstr ""
+
+#: src/main.c:5171
+msgid "Function"
+msgstr ""
+
+#: src/main.c:5187
+msgid "Add an entry"
+msgstr ""
+
+#: src/main.c:5188
+msgid "Delete the selected entry"
+msgstr ""
+
+#: src/main.c:5192
+msgid "Reset to the default key bindings"
+msgstr ""
+
+#: src/main.c:5193
+msgid "Import…"
+msgstr ""
+
+#: src/main.c:5194
+msgid "Export…"
+msgstr ""
+
+#: src/main.c:5200
+msgid "Edit"
+msgstr ""
+
+#: src/main.c:5334 src/textconv.c:26
+msgid "Auto detect"
+msgstr ""
+
+#: src/main.c:5338
+msgid "Open…"
+msgstr ""
+
+#: src/main.c:5339 src/keymap.c:81
+msgid "Reload"
+msgstr ""
+
+#: src/main.c:5346
+msgid "Change attributes (date and permissions)…"
+msgstr ""
+
+#: src/main.c:5356
+msgid "File operations"
+msgstr ""
+
+#: src/main.c:5360
+msgid "Editor settings…"
+msgstr ""
+
+#: src/main.c:5361
+msgid "File associations…"
+msgstr ""
+
+#: src/main.c:5374
+msgid "File name encoding"
+msgstr ""
+
+#: src/main.c:5376
+msgid "Show escape sequences as colors"
+msgstr ""
+
+#: src/main.c:5379
+msgid "Follow the system"
+msgstr ""
+
+#: src/main.c:5379
+msgid "Light"
+msgstr ""
+
+#: src/main.c:5379
+msgid "Dark"
+msgstr ""
+
+#: src/main.c:5388
+msgid "Appearance (dark mode)"
+msgstr ""
+
+#: src/main.c:5391
+msgid "PC-98 style colors (black text background)"
+msgstr ""
+
+#: src/main.c:5392 src/main.c:5563
+msgid "Show rendered as Markdown"
+msgstr ""
+
+#: src/main.c:5393
+msgid "Render Markdown files (.md) automatically"
+msgstr ""
+
+#: src/main.c:5397
+msgid "GitHub (strikethrough only with ~~)"
+msgstr ""
+
+#: src/main.c:5398
+msgid "CommonMark (no extensions)"
+msgstr ""
+
+#: src/main.c:5408
+msgid "Markdown dialect"
+msgstr ""
+
+#: src/main.c:5411 src/main.c:5575
+msgid "Show CSV in aligned columns"
+msgstr ""
+
+#: src/main.c:5412
+msgid "Align CSV files (.csv .tsv) automatically"
+msgstr ""
+
+#: src/main.c:5422
+msgid "CSV delimiter"
+msgstr ""
+
+#: src/main.c:5425
+msgid "First CSV row is a header (kept when scrolling)"
+msgstr ""
+
+#: src/main.c:5426
+msgid "Color the CSV columns"
+msgstr ""
+
+#: src/main.c:5427
+msgid "Cut long CSV cells"
+msgstr ""
+
+#: src/main.c:5428
+msgid "Show line numbers"
+msgstr ""
+
+#: src/main.c:5429
+msgid "Line number colors…"
+msgstr ""
+
+#: src/main.c:5434
+#, c-format
+msgid "%s characters"
+msgstr ""
+
+#: src/main.c:5442
+msgid "TAB width"
+msgstr ""
+
+#: src/main.c:5445
+msgid "Show hidden files"
+msgstr ""
+
+#: src/main.c:5446
+msgid "Font…"
+msgstr ""
+
+#: src/main.c:5451
+msgid "Key bindings…"
+msgstr ""
+
+#: src/main.c:5452 src/keymap.c:95
+msgid "Quit"
+msgstr ""
+
+#: src/main.c:5529
+msgid "Up (BackSpace)"
+msgstr ""
+
+#: src/main.c:5547
+msgid "Editor"
+msgstr ""
+
+#: src/main.c:5551
+#, c-format
+msgid "Open in editor (%s)"
+msgstr ""
+
+#: src/main.c:5562
+#, c-format
+msgid "Show rendered as Markdown (%s)"
+msgstr ""
+
+#: src/main.c:5574
+#, c-format
+msgid "Show CSV in aligned columns (%s)"
+msgstr ""
+
+#: src/main.c:5582
+msgid "Hex"
+msgstr ""
+
+#: src/main.c:5584
+msgid "Hex dump (Ctrl+B)"
+msgstr ""
+
+#: src/main.c:5587
+msgid "Wrap"
+msgstr ""
+
+#: src/main.c:5589
+msgid "Wrap long lines (Ctrl+W)"
+msgstr ""
+
+#: src/main.c:5596
+msgid "Text encoding"
+msgstr ""
+
+#: src/main.c:5630
+msgid "Name"
+msgstr ""
+
+#: src/main.c:5633
+msgid "Size"
+msgstr ""
+
+#: src/main.c:5635
+msgid "Date"
+msgstr ""
+
+#: src/main.c:5667 src/keymap.c:78
+msgid "Find previous"
+msgstr ""
+
+#: src/main.c:5668 src/keymap.c:77
+msgid "Find next"
+msgstr ""
+
+#: src/location.c:298
+msgid "This archive cannot be read"
+msgstr ""
+
+#: src/location.c:331
+#, c-format
+msgid "Cannot read the archive: %s"
+msgstr ""
+
+#: src/location.c:356
+msgid "Cannot read the archive"
+msgstr ""
+
+#: src/location.c:367
+msgid "Encrypted, cannot be read"
+msgstr ""
+
+#: src/location.c:383
+msgid "Too large"
+msgstr ""
+
+#: src/location.c:388
+msgid "Out of memory"
+msgstr ""
+
+#: src/location.c:393
+msgid "The -lh1- data ends too early"
+msgstr ""
+
+#: src/location.c:423
+#, c-format
+msgid "Cannot extract: %s"
+msgstr ""
+
+#: src/location.c:433
+msgid "Not found in the archive"
+msgstr ""
+
+#: src/location.c:950
+msgid "There is nothing above this"
+msgstr ""
+
+#: src/location.c:964
+msgid "Cannot open the directory"
+msgstr ""
+
+#: src/location.c:979
+msgid "Not an archive"
+msgstr ""
+
+#: src/location.c:1232
+msgid "There are no files to extract"
+msgstr ""
+
+#: src/location.c:1233
+msgid "No archive in the selection (select an archive file)"
+msgstr ""
+
+#: src/location.c:1295
+msgid "Cannot extract -lh1-"
+msgstr ""
+
+#: src/location.c:1314
+msgid "Cannot extract"
+msgstr ""
+
+#: src/location.c:1371
+msgid "Cannot open the archive\n"
+msgstr ""
+
+#: src/location.c:1407
+#, c-format
+msgid "%s: encrypted, cannot be extracted\n"
+msgstr ""
+
+#: src/location.c:1430
+#, c-format
+msgid "Cannot read the archive to the end: %s\n"
+msgstr ""
+
+#: src/keymap.c:30
+msgid "Up"
+msgstr ""
+
+#: src/keymap.c:31
+msgid "Down"
+msgstr ""
+
+#: src/keymap.c:32 src/keymap.c:63
+msgid "Previous page"
+msgstr ""
+
+#: src/keymap.c:33 src/keymap.c:64
+msgid "Next page"
+msgstr ""
+
+#: src/keymap.c:34 src/keymap.c:67
+msgid "To the top"
+msgstr ""
+
+#: src/keymap.c:35 src/keymap.c:68
+msgid "To the end"
+msgstr ""
+
+#: src/keymap.c:36
+msgid "Open (enter a directory or archive / go to the text)"
+msgstr ""
+
+#: src/keymap.c:37
+msgid "Open without the associations (enter an archive / go to the text)"
+msgstr ""
+
+#: src/keymap.c:38
+msgid "To the parent directory (leave an archive)"
+msgstr ""
+
+#: src/keymap.c:39
+msgid "Text: next page"
+msgstr ""
+
+#: src/keymap.c:40
+msgid "Text: previous page"
+msgstr ""
+
+#: src/keymap.c:41
+msgid "Move to the text"
+msgstr ""
+
+#: src/keymap.c:43
+msgid "Mark / unmark (and go to the next)"
+msgstr ""
+
+#: src/keymap.c:44
+msgid "Mark / unmark all"
+msgstr ""
+
+#: src/keymap.c:45
+msgid "Extract (the marked ones, or the selected one)"
+msgstr ""
+
+#: src/keymap.c:47
+msgid "Menu (same as right click)"
+msgstr ""
+
+#: src/keymap.c:53
+msgid "Delete permanently"
+msgstr ""
+
+#: src/keymap.c:57
+msgid "Search names"
+msgstr ""
+
+#: src/keymap.c:59
+msgid "Change attributes (date and permissions)"
+msgstr ""
+
+#: src/keymap.c:61
+msgid "Up one line"
+msgstr ""
+
+#: src/keymap.c:62
+msgid "Down one line"
+msgstr ""
+
+#: src/keymap.c:65
+msgid "Up half a page"
+msgstr ""
+
+#: src/keymap.c:66
+msgid "Down half a page"
+msgstr ""
+
+#: src/keymap.c:69
+msgid "Scroll left (no wrapping)"
+msgstr ""
+
+#: src/keymap.c:70
+msgid "Scroll right (no wrapping)"
+msgstr ""
+
+#: src/keymap.c:71
+msgid "Next file"
+msgstr ""
+
+#: src/keymap.c:72
+msgid "Previous file"
+msgstr ""
+
+#: src/keymap.c:73
+msgid "Back to the list"
+msgstr ""
+
+#: src/keymap.c:74
+msgid "Find"
+msgstr ""
+
+#: src/keymap.c:76
+msgid "Find (names in the list, text in the text)"
+msgstr ""
+
+#: src/keymap.c:79
+msgid "To the parent directory"
+msgstr ""
+
+#: src/keymap.c:80
+msgid "Open file…"
+msgstr ""
+
+#: src/keymap.c:82
+msgid "Toggle hidden files"
+msgstr ""
+
+#: src/keymap.c:83
+msgid "Toggle line wrapping"
+msgstr ""
+
+#: src/keymap.c:84
+msgid "Toggle hex dump"
+msgstr ""
+
+#: src/keymap.c:85
+msgid "Toggle escape sequence colors"
+msgstr ""
+
+#: src/keymap.c:86
+msgid "Toggle PC-98 style colors"
+msgstr ""
+
+#: src/keymap.c:87
+msgid "Next text encoding"
+msgstr ""
+
+#: src/keymap.c:88
+msgid "Text encoding: back to auto detection"
+msgstr ""
+
+#: src/keymap.c:90
+msgid "Toggle line numbers"
+msgstr ""
+
+#: src/keymap.c:91
+msgid "Toggle rendered Markdown"
+msgstr ""
+
+#: src/keymap.c:92
+msgid "Toggle CSV column view"
+msgstr ""
+
+#: src/keymap.c:93
+msgid "Cycle TAB width (8→4→2)"
+msgstr ""
+
+#: src/keymap.c:94
+msgid "Key bindings (list and settings)"
+msgstr ""
+
+#: src/keymap.c:99
+msgid "List"
+msgstr ""
+
+#: src/keymap.c:99
+msgid "Text"
+msgstr ""
+
+#: src/keymap.c:99
+msgid "Anywhere"
+msgstr ""
+
+#: src/keymap.c:289
+#, c-format
+msgid "There is no [%s]"
+msgstr ""
+
+#: src/keymap.c:326
+msgid ""
+" gpager key bindings. command=key;key;... (empty: no key)\n"
+" Key names are written the GTK way: j  <Shift>g  <Control>f  Page_Down  "
+"space  F3"
+msgstr ""
+
+#: src/keymap.c:411
+msgid ", "
+msgstr ""
+
+#: src/assoc.c:92
+#, c-format
+msgid ""
+" gpager file associations. extensions=command (any number of extensions, "
+"separated by spaces)\n"
+" %f is the file name (for a file in an archive, the temporary file it is "
+"extracted to)"
+msgstr ""
+
+#: src/markdown.c:259
+msgid "[image: "
+msgstr ""
+
+#: src/csv.c:31
+msgid "Auto"
+msgstr ""
+
+#: src/csv.c:31
+msgid "Comma (,)"
+msgstr ""
+
+#: src/csv.c:31
+msgid "Tab"
+msgstr ""
+
+#: src/csv.c:31
+msgid "Semicolon (;)"
+msgstr ""
+
+#: src/csv.c:31
+msgid "Vertical bar (|)"
+msgstr ""
+
+#: src/csv.c:31
+msgid "Space"
+msgstr ""
+
+#: src/fileops.c:143
+#, c-format
+msgid "%s is already in the destination (it is the same place)"
+msgstr ""
+
+#: src/fileops.c:148
+#, c-format
+msgid "Cannot move %s into itself"
+msgstr ""
+
+#: src/fileops.c:149
+#, c-format
+msgid "Cannot copy %s into itself"
+msgstr ""

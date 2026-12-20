@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa4c8"/>
+      <stop offset="1" stop-color="#5b779f"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b4c7e2"/>
+      <stop offset="1" stop-color="#8aa4c8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#cfe6ff" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="lens-clip"><circle cx="78" cy="76" r="26"/></clipPath>
+  </defs>
+
+  <!-- the archive: a box with a lid and a zipper -->
+  <ellipse cx="60" cy="116" rx="46" ry="5" fill="#000" opacity="0.18"/>
+  <rect x="14" y="44" width="92" height="66" rx="7" fill="url(#body)" stroke="#3f5778" stroke-width="3"/>
+  <rect x="8" y="22" width="104" height="26" rx="7" fill="url(#lid)" stroke="#3f5778" stroke-width="3"/>
+  <!-- zipper -->
+  <path d="M60 24 V108" stroke="#3f5778" stroke-width="3" stroke-dasharray="4 4" fill="none" opacity="0.8"/>
+  <rect x="53" y="36" width="14" height="16" rx="3" fill="#f2c94c" stroke="#8a6d12" stroke-width="2.5"/>
+  <circle cx="60" cy="46" r="2.6" fill="#8a6d12"/>
+  <!-- lines of text seen through the lens are drawn below -->
+  <!-- the magnifying glass -->
+  <!-- it starts under the ring, so nothing of it is seen in the lens -->
+  <path d="M98 96 L116 114" stroke="#3a2a1c" stroke-width="13" stroke-linecap="butt"/>
+  <circle cx="116" cy="114" r="6.5" fill="#3a2a1c"/>
+  <path d="M98 96 L116 114" stroke="#7a5638" stroke-width="8" stroke-linecap="butt"/>
+  <circle cx="116" cy="114" r="4" fill="#7a5638"/>
+  <circle cx="78" cy="76" r="26" fill="url(#glass)"/>
+  <g clip-path="url(#lens-clip)" fill="#2f4668" opacity="0.85">
+    <rect x="62" y="63" width="30" height="4" rx="2"/>
+    <rect x="62" y="72" width="22" height="4" rx="2"/>
+    <rect x="62" y="81" width="28" height="4" rx="2"/>
+    <rect x="62" y="90" width="16" height="4" rx="2"/>
+  </g>
+  <circle cx="78" cy="76" r="26" fill="none" stroke="#2c3e57" stroke-width="7"/>
+  <circle cx="78" cy="76" r="26" fill="none" stroke="#e9eef6" stroke-width="2.5" opacity="0.9"/>
+  <path d="M65 64 A17 17 0 0 1 77 59" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+</svg>
