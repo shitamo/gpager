@@ -54,6 +54,7 @@ typedef struct {
    GtkWidget            *enc_dd;
    GtkWidget            *search_bar;
    GtkWidget            *search_entry;
+   GtkWidget            *search_count;
    GtkWidget            *list_search_bar;
    GtkWidget            *list_search_entry;
    gboolean              list_search_shift;
@@ -1398,6 +1399,39 @@ add_column (Pager *p, const gchar *title, GCallback setup, gpointer setup_data,
  *   search
  *
  ******************************************************************************/
+#define SEARCH_COUNT_MAX 100000
+
+/* the number of matches and the place of the selected one ("3 / 12") */
+static void
+search_update_count (Pager *p, const gchar *needle, gboolean found)
+{
+   GtkTextIter it, ms, me, sel_s, sel_e;
+   guint total = 0, idx = 0;
+   gboolean has_sel = found && gtk_text_buffer_get_selection_bounds (p->buf, &sel_s, &sel_e);
+   gchar *c;
+
+   if (!needle || !*needle) {
+      gtk_label_set_text (GTK_LABEL (p->search_count), "");
+      return;
+   }
+   if (!found) {
+      gtk_label_set_text (GTK_LABEL (p->search_count), _("none"));
+      return;
+   }
+   gtk_text_buffer_get_start_iter (p->buf, &it);
+   while (total < SEARCH_COUNT_MAX
+          && gtk_text_iter_forward_search (&it, needle, GTK_TEXT_SEARCH_CASE_INSENSITIVE,
+                                           &ms, &me, NULL)) {
+      total++;
+      if (has_sel && !idx && gtk_text_iter_equal (&ms, &sel_s)) idx = total;
+      it = me;
+   }
+   if (total >= SEARCH_COUNT_MAX) c = g_strdup_printf ("%u / %u+", idx, total);
+   else c = g_strdup_printf ("%u / %u", idx, total);
+   gtk_label_set_text (GTK_LABEL (p->search_count), c);
+   g_free (c);
+}
+
 static void
 search (Pager *p, gboolean forward, gboolean from_here)
 {
@@ -1408,7 +1442,10 @@ search (Pager *p, gboolean forward, gboolean from_here)
    p->list_search_last = FALSE;
    gtk_text_buffer_get_bounds (p->buf, &start, &end);
    gtk_text_buffer_remove_tag_by_name (p->buf, "found", &start, &end);
-   if (!needle || !*needle) return;
+   if (!needle || !*needle) {
+      search_update_count (p, needle, FALSE);
+      return;
+   }
 
    if (gtk_text_buffer_get_selection_bounds (p->buf, &ms, &me))
       from = forward ? (from_here ? ms : me) : ms;
@@ -1427,11 +1464,20 @@ search (Pager *p, gboolean forward, gboolean from_here)
                                                 GTK_TEXT_SEARCH_CASE_INSENSITIVE, &ms, &me, NULL);
    if (!found) {
       gtk_widget_error_bell (p->search_entry);
+      search_update_count (p, needle, FALSE);
       return;
    }
    gtk_text_buffer_apply_tag_by_name (p->buf, "found", &ms, &me);
    gtk_text_buffer_select_range (p->buf, &ms, &me);
+   search_update_count (p, needle, TRUE);
    gtk_text_view_scroll_to_iter (GTK_TEXT_VIEW (p->text), &ms, 0.1, FALSE, 0, 0);
+}
+
+/* the text is another one: the old count is of no use */
+static void
+cb_buf_changed_count (GtkTextBuffer *b, Pager *p)
+{
+   if (p->search_count) gtk_label_set_text (GTK_LABEL (p->search_count), "");
 }
 
 static void cb_search_changed  (GtkSearchEntry *e, Pager *p) { search (p, TRUE, TRUE); }
@@ -5740,6 +5786,11 @@ pager_new (GtkApplication *app)
          g_free (tip);
          g_free (keys);
       }
+      p->search_count = gtk_label_new ("");
+      gtk_widget_add_css_class (p->search_count, "dim-label");
+      gtk_label_set_width_chars (GTK_LABEL (p->search_count), 9);
+      gtk_widget_set_margin_start (p->search_count, 8);
+      gtk_box_append (GTK_BOX (sbox), p->search_count);
       gtk_search_bar_set_child (GTK_SEARCH_BAR (p->search_bar), sbox);
    }
    gtk_search_bar_connect_entry (GTK_SEARCH_BAR (p->search_bar), GTK_EDITABLE (p->search_entry));
@@ -5759,6 +5810,7 @@ pager_new (GtkApplication *app)
       GTK_SOURCE_BUFFER (gtk_text_view_get_buffer (GTK_TEXT_VIEW (p->text))), NULL);
    gtk_text_buffer_set_enable_undo (gtk_text_view_get_buffer (GTK_TEXT_VIEW (p->text)), FALSE);
    p->buf = gtk_text_view_get_buffer (GTK_TEXT_VIEW (p->text));
+   g_signal_connect (p->buf, "changed", G_CALLBACK (cb_buf_changed_count), p);
    gtk_text_view_set_editable (GTK_TEXT_VIEW (p->text), FALSE);
    gtk_text_view_set_cursor_visible (GTK_TEXT_VIEW (p->text), FALSE);
    gtk_text_view_set_monospace (GTK_TEXT_VIEW (p->text), TRUE);
